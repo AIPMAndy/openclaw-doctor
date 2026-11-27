@@ -1,0 +1,49 @@
+# OpenClaw Doctor
+
+> 🔧 OpenClaw Gateway 诊断和修复工具 | Diagnostic and repair tool for OpenClaw Gateway
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/openclaw-doctor
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+5 分钟诊断并修复 OpenClaw Gateway 故障 | 专为飞书通道优化
+核心差异：不只是诊断工具，而是完整的 OpenClaw 健康管理系统 + 飞书开放平台更新监控。
+
+## 内容目录
+
+- 为什么选 OpenClaw Doctor？
+- 30 秒快速开始
+- 核心功能
+- 安装方式
+- 使用场景
+- 工具箱
+- 支持的问题类型
+- 快速示例
+- 自动化集成
+- Roadmap
+- 贡献指南
+- 相关资源
+- 作者
+- 许可证
+- Star History
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：OpenClaw Doctor
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/openclaw-doctor
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/openclaw-doctor/blob/main/llms.txt)
