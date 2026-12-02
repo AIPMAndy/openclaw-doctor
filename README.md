@@ -10,8 +10,6 @@
 
 [English](README_EN.md) | **简体中文**
 
-<img src="assets/demo.gif" width="700" alt="OpenClaw Doctor Demo">
-
 *一键诊断 → 自动修复 → 持续监控*
 
 </div>
